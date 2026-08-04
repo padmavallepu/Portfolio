@@ -1,0 +1,183 @@
+.admin-body { background: var(--navy-deep); }
+.hidden { display: none !important; }
+
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+.admin-login-card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--navy-raised);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 4px;
+  padding: 2rem;
+}
+.admin-login-card h1 {
+  font-family: var(--font-display);
+  margin: 0 0 1.5rem;
+}
+.admin-login-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-bottom: 1rem;
+}
+.admin-login-card input {
+  background: var(--navy);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 2px;
+  padding: 0.6rem 0.7rem;
+  color: var(--paper);
+}
+.admin-login-card .btn-primary { width: 100%; margin-top: 0.5rem; }
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 1.2rem;
+  font-size: 0.82rem;
+  color: var(--text-dim);
+  text-decoration: none;
+}
+.back-link:hover { color: var(--cyan); }
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 1.75rem;
+  border-bottom: 1px solid var(--blue-line-soft);
+}
+.admin-header > div { display: flex; gap: 0.7rem; }
+
+.admin-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.75rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+.admin-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.admin-panel-head h2 { font-family: var(--font-display); margin: 0; }
+
+.admin-list { display: flex; flex-direction: column; gap: 0.6rem; }
+.admin-row {
+  background: var(--navy-raised);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 3px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.admin-row-title { font-weight: 700; font-size: 0.95rem; }
+.admin-row-sub { color: var(--text-dim); font-size: 0.8rem; }
+.admin-row-actions { display: flex; gap: 0.5rem; flex-shrink: 0; }
+.admin-row-actions button {
+  background: none;
+  border: 1px solid var(--blue-line-soft);
+  color: var(--text-dim);
+  border-radius: 2px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.78rem;
+}
+.admin-row-actions button:hover { border-color: var(--cyan); color: var(--cyan); }
+
+.inline-form {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+.inline-form input, .inline-form select {
+  background: var(--navy-raised);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 2px;
+  padding: 0.55rem 0.7rem;
+  color: var(--paper);
+}
+.inline-form input[name="name"] { flex: 2; min-width: 140px; }
+.inline-form input[name="category"] { flex: 1; min-width: 120px; }
+
+/* Modal (shared pattern) */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 31, 56, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 20;
+}
+.modal-card {
+  background: var(--navy-raised);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 4px;
+  width: 100%;
+  max-width: 480px;
+  padding: 1.5rem;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 1.1rem;
+}
+.modal-head button { background: none; border: none; color: var(--text-dim); font-size: 1.1rem; }
+#project-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  margin-bottom: 0.9rem;
+}
+#project-form input, #project-form textarea {
+  background: var(--navy);
+  border: 1px solid var(--blue-line-soft);
+  border-radius: 2px;
+  padding: 0.6rem 0.7rem;
+  color: var(--paper);
+  font-family: var(--font-body);
+}
+.checkbox-label { flex-direction: row !important; align-items: center; gap: 0.5rem !important; }
+.checkbox-label input { width: auto; }
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+.modal-actions-right { display: flex; gap: 0.6rem; }
+.btn-danger {
+  background: transparent;
+  border: 1px solid var(--coral);
+  color: var(--coral);
+  padding: 0.55rem 1rem;
+  border-radius: 2px;
+  font-weight: 700;
+}
+.btn-danger:hover { background: var(--coral); color: var(--navy-deep); }
+
+@media (max-width: 560px) {
+  .admin-row { flex-direction: column; align-items: flex-start; }
+}

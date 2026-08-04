@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Alex Rivera — Portfolio</title>
+<meta name="description" content="Full-stack developer portfolio — projects, skills, and contact." />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-wrap">
+      <a href="#top" class="logo">AR<span class="logo-dot">.</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">Ledger No. 001 — Full-stack Developer</p>
+        <h1 class="hero-title">Alex Rivera builds<br />things that work<br />end to end.</h1>
+        <p class="hero-sub">
+          I design and ship full-stack web applications — from database schema
+          to the pixels you click on. This site itself is one of them.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary">See the work</a>
+          <a href="#contact" class="btn-outline">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-num">01</span> Selected work</h2>
+        <div id="projects-status" class="status-note">Loading projects…</div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-num">02</span> Tools of the trade</h2>
+        <div id="skills-list" class="skills-list"></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-inner about-grid">
+        <h2 class="section-title"><span class="section-num">03</span> About</h2>
+        <div class="about-copy">
+          <p>
+            I'm a developer who likes finishing things — taking an idea through
+            data modeling, API design, and UI polish until it's a real, working
+            product. Recently I've been focused on full-stack JavaScript,
+            relational databases, and building tools that are simple to run.
+          </p>
+          <p>
+            Outside of code, I'm usually reading, hiking, or tinkering with
+            some small side project that doesn't need to ship to anyone.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-inner">
+        <h2 class="section-title"><span class="section-num">04</span> Get in touch</h2>
+        <p class="contact-sub">Have a project in mind, or just want to say hi? Send a note.</p>
+        <form id="contact-form" class="contact-form">
+          <label>Name
+            <input type="text" name="name" required maxlength="150" />
+          </label>
+          <label>Email
+            <input type="email" name="email" required maxlength="150" />
+          </label>
+          <label>Message
+            <textarea name="message" rows="5" required maxlength="5000"></textarea>
+          </label>
+          <p class="form-feedback" id="contact-feedback"></p>
+          <button type="submit" class="btn-primary">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-inner footer-inner">
+      <span>© <span id="year"></span> Alex Rivera</span>
+      <a href="/admin.html" class="admin-link">Admin</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

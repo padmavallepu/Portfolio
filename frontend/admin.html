@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin — Portfolio</title>
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/admin.css" />
+</head>
+<body class="admin-body">
+
+  <div id="login-screen" class="admin-login">
+    <form id="login-form" class="admin-login-card">
+      <h1>Admin</h1>
+      <label>Password
+        <input type="password" name="password" required autocomplete="current-password" />
+      </label>
+      <p class="form-feedback error" id="login-error"></p>
+      <button type="submit" class="btn-primary">Log in</button>
+      <a href="/" class="back-link">← Back to site</a>
+    </form>
+  </div>
+
+  <div id="admin-screen" class="admin-screen hidden">
+    <header class="admin-header">
+      <span class="logo">AR<span class="logo-dot">.</span> Admin</span>
+      <div>
+        <a href="/" class="btn-outline">View site</a>
+        <button id="logout-btn" class="btn-outline">Log out</button>
+      </div>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-panel">
+        <div class="admin-panel-head">
+          <h2>Projects</h2>
+          <button id="new-project-btn" class="btn-primary">+ Add project</button>
+        </div>
+        <div id="admin-projects-list" class="admin-list"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-head">
+          <h2>Skills</h2>
+        </div>
+        <form id="skill-form" class="inline-form">
+          <input type="text" name="name" placeholder="Skill name" required />
+          <input type="text" name="category" placeholder="Category (e.g. backend)" />
+          <select name="proficiency">
+            <option value="1">1</option><option value="2">2</option>
+            <option value="3" selected>3</option><option value="4">4</option><option value="5">5</option>
+          </select>
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+        <div id="admin-skills-list" class="admin-list"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-head">
+          <h2>Messages</h2>
+        </div>
+        <div id="admin-messages-list" class="admin-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Project edit/create modal -->
+  <div id="project-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <span id="modal-title">New project</span>
+        <button id="modal-close" class="btn-icon" aria-label="Close">✕</button>
+      </div>
+      <form id="project-form">
+        <input type="hidden" name="id" />
+        <label>Title
+          <input type="text" name="title" required maxlength="150" />
+        </label>
+        <label>Description
+          <textarea name="description" rows="3" required maxlength="2000"></textarea>
+        </label>
+        <label>Tech stack
+          <input type="text" name="tech_stack" placeholder="e.g. React, Node.js, MySQL" required />
+        </label>
+        <label>Image URL
+          <input type="url" name="image_url" placeholder="https://…" />
+        </label>
+        <label>Live URL
+          <input type="url" name="live_url" placeholder="https://…" />
+        </label>
+        <label>Repo URL
+          <input type="url" name="repo_url" placeholder="https://github.com/…" />
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" name="featured" />
+          Featured project
+        </label>
+        <p class="form-feedback error" id="project-error"></p>
+        <div class="modal-actions">
+          <button type="button" id="delete-project-btn" class="btn-danger hidden">Delete</button>
+          <div class="modal-actions-right">
+            <button type="button" id="cancel-project-btn" class="btn-outline">Cancel</button>
+            <button type="submit" class="btn-primary">Save</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
